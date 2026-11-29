@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ketcher molecule drawing",
+    "description": "Draw a chemical structure and insert its SMILES into the message. The molecule button sits in the composer tool row, before the model selector; it opens a Ketcher editor in a dialog. Insert SMILES writes the structure at the composer caret, and Copy puts it on the clipboard. The chemistry engine is bundled in this plugin and runs locally in the page, so no structure or drawing leaves the machine and no agent tool is added. The first opening loads about 15 MB of chemistry engine from this app, so it can take a few seconds; later openings reuse it. Only the SMILES text is kept — the drawing itself is not saved in the transcript."
+  }
+}

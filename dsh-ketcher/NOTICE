@@ -1,0 +1,15 @@
+Ketcher molecule drawing — DeepSeek Harness plugin
+Copyright 2026 QuantaBricks
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes Ketcher, Copyright (C) 2018 EPAM Systems, and software
+developed at EPAM Systems, Inc., licensed under the Apache License, Version 2.0.
+
+The static build in embed/ is the QuantaBricks/ketcher-draw v1.0.1 release of
+that editor (Apache-2.0, upstream checksum
+sha256:9ebeb11116d6691633ca8a20791cf02cb7a69fdda66b125fe8be678f0c4a53c7),
+redistributed with a single edit to its branding link — see the package README,
+"Vendored edit in embed/", and scripts/patch-branding.mjs. The original Ketcher
+attribution and third-party dependency list ship alongside it in embed/NOTICE
+and embed/LICENSE.
