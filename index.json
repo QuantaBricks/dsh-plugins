@@ -24,10 +24,10 @@
         "en": "Draw a chemical structure and insert its SMILES into the message. The molecule button sits in the composer tool row, before the model selector; it opens a Ketcher editor in a dialog. Insert SMILES writes the structure at the composer caret, and Copy puts it on the clipboard. The chemistry engine is bundled in this plugin and runs locally in the page, so no structure or drawing leaves the machine and no agent tool is added. The first opening loads about 15 MB of chemistry engine from this app, so it can take a few seconds; later openings reuse it. Only the SMILES text is kept — the drawing itself is not saved in the transcript.",
         "zh": "绘制化学结构，并将其 SMILES 插入消息。分子按钮位于输入框工具栏、模型选择器之前，点击后打开 Ketcher 编辑器对话框。「插入 SMILES」会把结构以 SMILES 文本写入输入框光标处，「复制」则写入剪贴板。化学引擎随本插件一起打包并在页面本地运行，结构与图形不会离开本机，也不会新增任何智能体工具。首次打开需要从本应用加载约 15 MB 的化学引擎，可能等待几秒；之后会复用。仅保留 SMILES 文本——绘图本身不会保存到会话记录中。"
       },
-      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkJlbnplbmUgcmluZyI+CiAgPHBhdGggZD0iTTE4IDUgMjkuMyAxMS41djEzTDE4IDMxIDYuNyAyNC41di0xM1oiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM1NzA4YSIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSIxOCIgY3k9IjE4IiByPSI1LjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM1NzA4YSIgc3Ryb2tlLXdpZHRoPSIyLjIiLz4KPC9zdmc+Cg==",
-      "homepage": "https://github.com/QuantaBricks/dsh-plugins/tree/main/dsh-ketcher#readme",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkJlbnplbmUgcmluZyI+DQogIDxwYXRoIGQ9Ik0xOCA1IDI5LjMgMTEuNXYxM0wxOCAzMSA2LjcgMjQuNXYtMTNaIiBmaWxsPSJub25lIiBzdHJva2U9IiMzNTcwOGEiIHN0cm9rZS13aWR0aD0iMi4zIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+DQogIDxjaXJjbGUgY3g9IjE4IiBjeT0iMTgiIHI9IjUuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzU3MDhhIiBzdHJva2Utd2lkdGg9IjIuMiIvPg0KPC9zdmc+DQo=",
+      "homepage": "https://github.com/QuantaBricks/dsh-ketcher#readme",
       "repository": {
-        "url": "https://github.com/QuantaBricks/dsh-plugins"
+        "url": "https://github.com/QuantaBricks/dsh-ketcher"
       },
       "metadata": {
         "keywords": [],
@@ -37,12 +37,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1795939094,
+          "publishTimestamp": 1795939362,
           "source": {
             "type": "git",
-            "url": "https://github.com/QuantaBricks/dsh-plugins",
-            "commit": "231da376c57a6ca4ac8545a08503f9a3b0770093",
-            "path": "dsh-ketcher"
+            "url": "https://github.com/QuantaBricks/dsh-ketcher",
+            "commit": "deb716cfe52791ba88241c5915d212522e55a99b"
           },
           "engines": {}
         }

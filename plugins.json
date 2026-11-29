@@ -6,10 +6,8 @@
   },
   "plugins": [
     {
-      "dir": "dsh-ketcher",
-      "git": "231da376c57a6ca4ac8545a08503f9a3b0770093",
-      "subdir": "dsh-ketcher"
+      "dir": "../dsh-ketcher",
+      "git": "deb716cfe52791ba88241c5915d212522e55a99b"
     }
   ]
 }
-
