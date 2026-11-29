@@ -24,7 +24,7 @@
         "en": "Draw a molecule and put its SMILES into the message. Click the benzene icon at the right of the composer tool row, draw, then press Insert SMILES. Runs locally in this app: no network, no agent tool, and only the SMILES text is kept. The first opening loads a 15 MB chemistry engine, so it takes a moment.",
         "zh": "画分子，把它的 SMILES 插进消息。点输入框工具栏右侧的苯环图标，画完按「插入 SMILES」。全部在本应用本地运行：不联网、不加智能体工具，只保留 SMILES 文本。首次打开需加载约 15 MB 化学引擎，稍等片刻。"
       },
-      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkJpcGhlbnlsLCBkcmF3biBhcyBhIEtla3Vsw6kgc3RydWN0dXJlIj4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiMzNTcwOGEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+CiAgICA8cGF0aCBkPSJNMTYuNiAxOCAxMy4xIDI0LjA2IDYuMSAyNC4wNiAyLjYgMTggNi4xIDExLjk0IDEzLjEgMTEuOTRaIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgPHBhdGggZD0iTTMzLjQgMTggMjkuOSAyNC4wNiAyMi45IDI0LjA2IDE5LjQgMTggMjIuOSAxMS45NCAyOS45IDExLjk0WiIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICAgIDxwYXRoIGQ9Ik0xNi42IDE4IDE5LjQgMTgiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8cGF0aCBkPSJNMTEuOSAyMi41NiA3LjMgMjIuNTYiIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgICA8cGF0aCBkPSJNNC40IDE3Ljg4IDYuOSAxMy41NiIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxwYXRoIGQ9Ik0xMi4zIDEzLjU2IDE0LjggMTcuODgiIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgICA8cGF0aCBkPSJNMjguNyAyMi41NiAyNC4yIDIyLjU2IiBzdHJva2Utd2lkdGg9IjEuNCIvPgogICAgPHBhdGggZD0iTTIxLjIgMTcuODggMjMuNyAxMy41NiIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICAgIDxwYXRoIGQ9Ik0yOS4xIDEzLjU2IDMxLjYgMTcuODgiIHN0cm9rZS13aWR0aD0iMS40Ii8+CiAgPC9nPgo8L3N2Zz4K",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkJlbnplbmUgcmluZywgZHJhd24gYXMgYSBLZWt1bMOpIHN0cnVjdHVyZSI+CiAgPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzU3MDhhIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPgogICAgPHBhdGggZD0iTTE4IDUuNSAyOC44MyAxMS43NXYxMi41TDE4IDMwLjUgNy4xNyAyNC4yNXYtMTIuNVoiIHN0cm9rZS13aWR0aD0iMi4yIi8+CiAgICA8cGF0aCBkPSJNOS40IDE0djgiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8cGF0aCBkPSJNMTguNiAyNy42IDI2LjAgMjMuMzUiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8cGF0aCBkPSJNMjYuMCAxMi42NSAxOC42IDguNCIgc3Ryb2tlLXdpZHRoPSIxLjgiLz4KICA8L2c+Cjwvc3ZnPgo=",
       "homepage": "https://github.com/QuantaBricks/dsh-ketcher#readme",
       "repository": {
         "url": "https://github.com/QuantaBricks/dsh-ketcher"
@@ -37,11 +37,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1795993627,
+          "publishTimestamp": 1795993953,
           "source": {
             "type": "git",
             "url": "https://github.com/QuantaBricks/dsh-ketcher",
-            "commit": "2054253b064f52d03b3b8a00d170e74cab2ca115"
+            "commit": "f5dbb4563a120c202594be1a3f9367b22089f67c"
           },
           "engines": {}
         }

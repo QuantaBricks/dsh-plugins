@@ -10,7 +10,7 @@
   "plugins": [
     {
       "dir": "../dsh-ketcher",
-      "git": "2054253b064f52d03b3b8a00d170e74cab2ca115"
+      "git": "f5dbb4563a120c202594be1a3f9367b22089f67c"
     }
   ]
 }
