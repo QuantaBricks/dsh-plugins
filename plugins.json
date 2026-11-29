@@ -7,8 +7,9 @@
   "plugins": [
     {
       "dir": "../dsh-ketcher",
-      "git": "1936784735acbb062d4ea523d6e3f67fffee65af"
+      "git": ""
     }
   ]
 }
+
 
