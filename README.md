@@ -17,17 +17,22 @@ repository appear in the same listing.
 
 ## Install one project directly
 
-**Settings → Plugins → Add plugin** and paste:
+**Settings → Plugins → Add plugin** and paste the project's repository URL:
 
 ```
-https://github.com/QuantaBricks/dsh-plugins#path:dsh-ketcher
+https://github.com/QuantaBricks/dsh-ketcher
 ```
+
+Each project lives in its own repository, so the install spec needs no
+subdirectory. (A monorepo would need `#path:<dir>`, which pnpm resolves by moving
+the directory out of a checkout — verified destructive on Windows, so this
+library keeps repositories separate and the index carries no `path`.)
 
 ## Projects
 
 | Project | What it does |
 |---|---|
-| [`dsh-ketcher`](dsh-ketcher/README.md) | Draw a chemical structure in the composer and insert its SMILES |
+| [`dsh-ketcher`](https://github.com/QuantaBricks/dsh-ketcher) | Draw a chemical structure in the composer and insert its SMILES |
 
 ## Maintaining this library
 
@@ -35,8 +40,12 @@ https://github.com/QuantaBricks/dsh-plugins#path:dsh-ketcher
 source (`git` pinned to a commit, or `npm` for a published package):
 
 ```json
-{ "dir": "dsh-ketcher", "git": "<40-hex commit>", "subdir": "dsh-ketcher" }
+{ "dir": "../dsh-ketcher", "git": "<40-hex commit>" }
 ```
+
+`dir` is the local package directory relative to `plugins.json`; `git` pins the
+commit the index installs from (drop `subdir` — that field is only for a package
+that is not at its repository root).
 
 After adding or updating a project:
 
@@ -56,3 +65,4 @@ Commit both `plugins.json` and `index.json`, then push.
 
 Apache-2.0. Each project carries its own `LICENSE` and, where it redistributes
 third-party code, its own `NOTICE`.
+
