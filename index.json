@@ -37,11 +37,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1795939362,
+          "publishTimestamp": 1795939882,
           "source": {
             "type": "git",
             "url": "https://github.com/QuantaBricks/dsh-ketcher",
-            "commit": "deb716cfe52791ba88241c5915d212522e55a99b"
+            "commit": "1936784735acbb062d4ea523d6e3f67fffee65af"
           },
           "engines": {}
         }
