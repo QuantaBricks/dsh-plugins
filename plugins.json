@@ -1,5 +1,8 @@
 {
-  "title": { "en": "QuantaBricks DSH plugins", "zh": "QuantaBricks DSH 插件库" },
+  "title": {
+    "en": "QuantaBricks DSH plugins",
+    "zh": "QuantaBricks DSH 插件库"
+  },
   "description": {
     "en": "DeepSeek Harness plugins published by QuantaBricks: molecular structure drawing and whatever comes next.",
     "zh": "由 QuantaBricks 发布的 DeepSeek Harness 插件：分子结构绘制，以及后续的其它插件。"
@@ -7,9 +10,7 @@
   "plugins": [
     {
       "dir": "../dsh-ketcher",
-      "git": ""
+      "git": "2054253b064f52d03b3b8a00d170e74cab2ca115"
     }
   ]
 }
-
-
