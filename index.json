@@ -37,7 +37,7 @@
       "versions": [
         {
           "version": "1.0.3",
-          "publishTimestamp": 1796081928,
+          "publishTimestamp": 1796082230,
           "source": {
             "type": "git",
             "url": "https://github.com/QuantaBricks/dsh-ketcher",
@@ -75,12 +75,12 @@
       },
       "versions": [
         {
-          "version": "0.10.4",
-          "publishTimestamp": 1796081928,
+          "version": "0.10.5",
+          "publishTimestamp": 1796082230,
           "source": {
             "type": "git",
             "url": "https://github.com/XinChenQC/dsh-molstar",
-            "commit": "513e999e4a3e9298926b9151e3299a7cd331b8f8"
+            "commit": "1491fbf6c5ac4413688f2cdc9b439850fc832c8f"
           },
           "engines": {}
         }
