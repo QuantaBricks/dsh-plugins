@@ -37,7 +37,7 @@
       "versions": [
         {
           "version": "1.0.3",
-          "publishTimestamp": 1796078035,
+          "publishTimestamp": 1796078113,
           "source": {
             "type": "git",
             "url": "https://github.com/QuantaBricks/dsh-ketcher",
@@ -57,7 +57,7 @@
         "en": "A start-page card in the right Sidebar that opens structures in a 3D panel, lists structure files from the workspace, and turns a picked residue into a reference line in the draft.",
         "zh": "右侧栏 Start 页的一张卡片：在 3D 面板里打开结构，列出工作区里的结构文件，并把点选的残基写成草稿里的引用行。"
       },
-      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Ik1vbGVjdWxhciBzdHJ1Y3R1cmUgdmlld2VyIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ibXNSaW5nIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzNkN2JiZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxZjRlN2QiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSIjMGYxYTI2Ii8+CiAgPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI21zUmluZykiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0zMiAxMy41IDQ5LjUgMjMuN3YyMC42TDMyIDU0LjUgMTQuNSA0NC4zVjIzLjdaIi8+CiAgICA8cGF0aCBkPSJNMzIgMTMuNSAzMiAzNE00OS41IDIzLjcgMzIgMzRNNDkuNSA0NC4zIDMyIDM0TTE0LjUgNDQuMyAzMiAzNE0xNC41IDIzLjcgMzIgMzQiIHN0cm9rZS1vcGFjaXR5PSIwLjU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDwvZz4KICA8ZyBmaWxsPSIjZTdlZWY3Ij4KICAgIDxjaXJjbGUgY3g9IjMyIiBjeT0iMTMuNSIgcj0iMy4xIi8+CiAgICA8Y2lyY2xlIGN4PSI0OS41IiBjeT0iMjMuNyIgcj0iMi42Ii8+CiAgICA8Y2lyY2xlIGN4PSI0OS41IiBjeT0iNDQuMyIgcj0iMi42Ii8+CiAgICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjU0LjUiIHI9IjMuMSIvPgogICAgPGNpcmNsZSBjeD0iMTQuNSIgY3k9IjQ0LjMiIHI9IjIuNiIvPgogICAgPGNpcmNsZSBjeD0iMTQuNSIgY3k9IjIzLjciIHI9IjIuNiIvPgogIDwvZz4KICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjM0IiByPSI0LjIiIGZpbGw9IiM3ZmM0ZmYiLz4KPC9zdmc+Cg==",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkJpb21vbGVjdWxlIFZpZXciPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJxYkRuYSIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM4ZmQwZmYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjM2Q3YmJmIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iIzBmMWEyNiIvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNxYkRuYSkiIHN0cm9rZS13aWR0aD0iNC4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiPgogICAgPHBhdGggZD0iTTI0IDEyQzQyIDIxIDQyIDI5IDI0IDM4IDYgNDcgNiA1NSAyNCA2MCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAtNCkiLz4KICAgIDxwYXRoIGQ9Ik00MCAxMkMyMiAyMSAyMiAyOSA0MCAzOCA1OCA0NyA1OCA1NSA0MCA2MCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAtNCkiLz4KICA8L2c+CiAgPGcgc3Ryb2tlPSIjY2ZlNmZiIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIwLjg1Ij4KICAgIDxwYXRoIGQ9Ik0yNi41IDI1LjVIMzcuNSIvPgogICAgPHBhdGggZD0iTTI2LjUgMzguNUgzNy41Ii8+CiAgPC9nPgo8L3N2Zz4K",
       "homepage": "https://github.com/XinChenQC/dsh-molstar#readme",
       "repository": {
         "url": "https://github.com/XinChenQC/dsh-molstar"
@@ -75,12 +75,12 @@
       },
       "versions": [
         {
-          "version": "0.4.0",
-          "publishTimestamp": 1796078035,
+          "version": "0.4.1",
+          "publishTimestamp": 1796078113,
           "source": {
             "type": "git",
             "url": "https://github.com/XinChenQC/dsh-molstar",
-            "commit": "b50906880c0b34d5c205eaa57bffe5125da3d253"
+            "commit": "200d189d76e5578d64ccb8fe3ed8b64875a371b1"
           },
           "engines": {}
         }
