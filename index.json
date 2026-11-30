@@ -5,8 +5,8 @@
     "zh": "QuantaBricks DSH 插件库"
   },
   "description": {
-    "en": "DeepSeek Harness plugins published by QuantaBricks: molecular structure drawing and whatever comes next.",
-    "zh": "由 QuantaBricks 发布的 DeepSeek Harness 插件：分子结构绘制，以及后续的其它插件。"
+    "en": "DeepSeek Harness plugins published by QuantaBricks: molecular structure drawing, structure viewing, and whatever comes next.",
+    "zh": "由 QuantaBricks 发布的 DeepSeek Harness 插件：分子结构绘制、结构查看，以及后续的其它插件。"
   },
   "metadata": {
     "categories": {},
@@ -37,11 +37,50 @@
       "versions": [
         {
           "version": "1.0.3",
-          "publishTimestamp": 1795997329,
+          "publishTimestamp": 1796076644,
           "source": {
             "type": "git",
             "url": "https://github.com/QuantaBricks/dsh-ketcher",
             "commit": "8f154f7154db5d13aa93ffbad84f6109957d5ed6"
+          },
+          "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "dsh-molstar",
+      "title": {
+        "en": "Molecular structure viewer",
+        "zh": "分子结构查看器"
+      },
+      "description": {
+        "en": "Opens structures in a 3D panel inside the composer tool row, lists structure files from the workspace, and inserts the picked residue as a reference in the draft.",
+        "zh": "在输入框工具栏打开 3D 结构面板，列出工作区里的结构文件，并把点选的残基作为引用插入草稿。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Ik1vbGVjdWxhciBzdHJ1Y3R1cmUgdmlld2VyIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ibXNSaW5nIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzNkN2JiZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxZjRlN2QiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSIjMGYxYTI2Ii8+CiAgPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI21zUmluZykiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0zMiAxMy41IDQ5LjUgMjMuN3YyMC42TDMyIDU0LjUgMTQuNSA0NC4zVjIzLjdaIi8+CiAgICA8cGF0aCBkPSJNMzIgMTMuNSAzMiAzNE00OS41IDIzLjcgMzIgMzRNNDkuNSA0NC4zIDMyIDM0TTE0LjUgNDQuMyAzMiAzNE0xNC41IDIzLjcgMzIgMzQiIHN0cm9rZS1vcGFjaXR5PSIwLjU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDwvZz4KICA8ZyBmaWxsPSIjZTdlZWY3Ij4KICAgIDxjaXJjbGUgY3g9IjMyIiBjeT0iMTMuNSIgcj0iMy4xIi8+CiAgICA8Y2lyY2xlIGN4PSI0OS41IiBjeT0iMjMuNyIgcj0iMi42Ii8+CiAgICA8Y2lyY2xlIGN4PSI0OS41IiBjeT0iNDQuMyIgcj0iMi42Ii8+CiAgICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjU0LjUiIHI9IjMuMSIvPgogICAgPGNpcmNsZSBjeD0iMTQuNSIgY3k9IjQ0LjMiIHI9IjIuNiIvPgogICAgPGNpcmNsZSBjeD0iMTQuNSIgY3k9IjIzLjciIHI9IjIuNiIvPgogIDwvZz4KICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjM0IiByPSI0LjIiIGZpbGw9IiM3ZmM0ZmYiLz4KPC9zdmc+Cg==",
+      "homepage": "https://github.com/QuantaBricks/dsh-molstar#readme",
+      "repository": {
+        "url": "https://github.com/QuantaBricks/dsh-molstar"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "plugin",
+          "molstar",
+          "molecule",
+          "viewer"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796076644,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/QuantaBricks/dsh-molstar",
+            "commit": "cc3ca51becadebc135a519f5fc0c14fb04469b89"
           },
           "engines": {}
         }
