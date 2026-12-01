@@ -14,8 +14,7 @@
     },
     {
       "dir": "../dsh-molstar",
-      "url": "https://github.com/XinChenQC/dsh-molstar",
-      "git": "fb199aee1bb49c7328c787105f96b7c773e6fc9c"
+      "url": "https://github.com/XinChenQC/dsh-molstar"
     }
   ]
 }
